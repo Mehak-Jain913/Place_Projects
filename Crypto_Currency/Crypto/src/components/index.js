@@ -1,0 +1,7 @@
+export {default as Navbar} from './Navbar'
+export {default as HomePage} from '../pages/HomePage'
+export {default as Exchanges} from '../pages/Exchanges'
+export {default as CryptoCurrencies} from '../pages/CryptoCurrencies'
+export {default as CryptoDetails} from '../pages/CryptoDetails'
+export {default as News} from '../pages/News'
+export {default as More} from '../pages/More'

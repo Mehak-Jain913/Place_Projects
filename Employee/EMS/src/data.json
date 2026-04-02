@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfYRAWqd6TQyF2T7q3XretY6PCSDQVBnPhYg&s",
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john.doe@company.com",
+    "contactNumber": "+1-234-567-8901",
+    "address": "123 Main St, New York, USA",
+    "position": "Software Engineer",
+    "salary": 75000,
+    "dateHired": "2022-01-15"
+  },
+  {
+    "id": 2,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfYRAWqd6TQyF2T7q3XretY6PCSDQVBnPhYg&s",
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "email": "jane.smith@company.com",
+    "contactNumber": "+1-234-567-8902",
+    "address": "456 Oak Street, California, USA",
+    "position": "Frontend Developer",
+    "salary": 70000,
+    "dateHired": "2021-08-10"
+  },
+  {
+    "id": 3,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzFkICsrt-cC-vd9RKGSRZoGd7qLH6yBlNGg&s",
+    "firstName": "Mehak",
+    "lastName": "Jain",
+    "email": "mehak.jain@company.com",
+    "contactNumber": "+91-98765-43210",
+    "address": "Indore, Madhya Pradesh, India",
+    "position": "Full Stack Developer",
+    "salary": 85000,
+    "dateHired": "2023-04-20"
+  },
+  {
+    "id": 4,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzFkICsrt-cC-vd9RKGSRZoGd7qLH6yBlNGg&s",
+    "firstName": "Gungun",
+    "lastName": "Sharma",
+    "email": "gungun.sharma@company.com",
+    "contactNumber": "+91-91234-56789",
+    "address": "Jaipur, Rajasthan, India",
+    "position": "UI/UX Designer",
+    "salary": 65000,
+    "dateHired": "2022-11-05"
+  },
+  {
+    "id": 5,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfYRAWqd6TQyF2T7q3XretY6PCSDQVBnPhYg&s",
+    "firstName": "Kian",
+    "lastName": "Brown",
+    "email": "kian.brown@company.com",
+    "contactNumber": "+44-7700-900123",
+    "address": "London, United Kingdom",
+    "position": "Backend Developer",
+    "salary": 80000,
+    "dateHired": "2020-06-18"
+  }
+]
